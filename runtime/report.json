@@ -11,6 +11,7 @@
     "pending": 0,
     "void_holidays": 0,
     "void_reference_errors": 0,
+    "void_unverified_sessions": 0,
     "remaining_to_issue": null,
     "accuracy": null,
     "status": "IN_PROGRESS"
@@ -83,6 +84,7 @@
     "refit_every_egx_sessions": 20
   },
   "model_version": 2,
+  "trained_through": "2026-11-23",
   "active_markets": [
     "NASDAQ",
     "NYSE",
@@ -326,5 +328,5 @@
       "signed_momentum_standardized_coefficient": 0.06001252424071956
     }
   ],
-  "method": "The frozen model issues forecasts before regular EGX opening. The target compares the final EGX30 close to the previous session close. Historical and live scores are separate."
+  "method": "Model remains frozen throughout the trial. The target compares the final EGX30 close to the previous session close."
 }

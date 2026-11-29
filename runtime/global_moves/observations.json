@@ -1,32 +1,8 @@
 {
   "markets": {
     "SHANGHAI": {
-      "checked_at_cairo": "2026-11-23T16:38:16.488902+02:00",
+      "checked_at_cairo": "2026-11-29T23:25:35.125385+02:00",
       "rows": {
-        "2022-12-20": {
-          "price": 3073.7659,
-          "price_at_cairo": "2022-12-20T09:00:00+02:00",
-          "available_at_cairo": "2022-12-20T09:20:00+02:00",
-          "source": "TradingView SSE:000001"
-        },
-        "2022-12-21": {
-          "price": 3068.4105,
-          "price_at_cairo": "2022-12-21T09:00:00+02:00",
-          "available_at_cairo": "2022-12-21T09:20:00+02:00",
-          "source": "TradingView SSE:000001"
-        },
-        "2022-12-22": {
-          "price": 3054.4313,
-          "price_at_cairo": "2022-12-22T09:00:00+02:00",
-          "available_at_cairo": "2022-12-22T09:20:00+02:00",
-          "source": "TradingView SSE:000001"
-        },
-        "2022-12-23": {
-          "price": 3045.8664,
-          "price_at_cairo": "2022-12-23T09:00:00+02:00",
-          "available_at_cairo": "2022-12-23T09:20:00+02:00",
-          "source": "TradingView SSE:000001"
-        },
         "2022-12-26": {
           "price": 3065.5626,
           "price_at_cairo": "2022-12-26T09:00:00+02:00",
@@ -5702,11 +5678,35 @@
           "price_at_cairo": "2026-11-23T09:00:00+02:00",
           "available_at_cairo": "2026-11-23T09:20:00+02:00",
           "source": "TradingView SSE:000001"
+        },
+        "2026-11-24": {
+          "price": 3548.3694,
+          "price_at_cairo": "2026-11-24T09:00:00+02:00",
+          "available_at_cairo": "2026-11-24T09:20:00+02:00",
+          "source": "TradingView SSE:000001"
+        },
+        "2026-11-25": {
+          "price": 3476.4697,
+          "price_at_cairo": "2026-11-25T09:00:00+02:00",
+          "available_at_cairo": "2026-11-25T09:20:00+02:00",
+          "source": "TradingView SSE:000001"
+        },
+        "2026-11-26": {
+          "price": 3476.8816,
+          "price_at_cairo": "2026-11-26T09:00:00+02:00",
+          "available_at_cairo": "2026-11-26T09:20:00+02:00",
+          "source": "TradingView SSE:000001"
+        },
+        "2026-11-27": {
+          "price": 3606.4868,
+          "price_at_cairo": "2026-11-27T09:00:00+02:00",
+          "available_at_cairo": "2026-11-27T09:20:00+02:00",
+          "source": "TradingView SSE:000001"
         }
       }
     },
     "JAPAN": {
-      "checked_at_cairo": "2026-11-23T16:38:16.488902+02:00",
+      "checked_at_cairo": "2026-11-29T23:25:35.125385+02:00",
       "rows": {
         "2023-12-14": {
           "price": 32686.18,
@@ -9997,6 +9997,30 @@
           "price_at_cairo": "2026-11-20T09:00:00+02:00",
           "available_at_cairo": "2026-11-20T09:20:00+02:00",
           "source": "TradingView TVC:NI225"
+        },
+        "2026-11-24": {
+          "price": 58644.58,
+          "price_at_cairo": "2026-11-24T09:00:00+02:00",
+          "available_at_cairo": "2026-11-24T09:20:00+02:00",
+          "source": "TradingView TVC:NI225"
+        },
+        "2026-11-25": {
+          "price": 57011.57,
+          "price_at_cairo": "2026-11-25T09:00:00+02:00",
+          "available_at_cairo": "2026-11-25T09:20:00+02:00",
+          "source": "TradingView TVC:NI225"
+        },
+        "2026-11-26": {
+          "price": 57499.11,
+          "price_at_cairo": "2026-11-26T09:00:00+02:00",
+          "available_at_cairo": "2026-11-26T09:20:00+02:00",
+          "source": "TradingView TVC:NI225"
+        },
+        "2026-11-27": {
+          "price": 58711.06,
+          "price_at_cairo": "2026-11-27T09:00:00+02:00",
+          "available_at_cairo": "2026-11-27T09:20:00+02:00",
+          "source": "TradingView TVC:NI225"
         }
       }
     },
@@ -10108,32 +10132,8 @@
       }
     },
     "SHENZHEN": {
-      "checked_at_cairo": "2026-11-23T16:38:16.488902+02:00",
+      "checked_at_cairo": "2026-11-29T23:25:35.125385+02:00",
       "rows": {
-        "2022-12-20": {
-          "price": 10949.1201,
-          "price_at_cairo": "2022-12-20T09:00:00+02:00",
-          "available_at_cairo": "2022-12-20T09:20:00+02:00",
-          "source": "TradingView SZSE:399001"
-        },
-        "2022-12-21": {
-          "price": 10912.0895,
-          "price_at_cairo": "2022-12-21T09:00:00+02:00",
-          "available_at_cairo": "2022-12-21T09:20:00+02:00",
-          "source": "TradingView SZSE:399001"
-        },
-        "2022-12-22": {
-          "price": 10876.31,
-          "price_at_cairo": "2022-12-22T09:00:00+02:00",
-          "available_at_cairo": "2022-12-22T09:20:00+02:00",
-          "source": "TradingView SZSE:399001"
-        },
-        "2022-12-23": {
-          "price": 10849.6368,
-          "price_at_cairo": "2022-12-23T09:00:00+02:00",
-          "available_at_cairo": "2022-12-23T09:20:00+02:00",
-          "source": "TradingView SZSE:399001"
-        },
         "2022-12-26": {
           "price": 10978.9853,
           "price_at_cairo": "2022-12-26T09:00:00+02:00",
@@ -15809,11 +15809,35 @@
           "price_at_cairo": "2026-11-23T09:00:00+02:00",
           "available_at_cairo": "2026-11-23T09:20:00+02:00",
           "source": "TradingView SZSE:399001"
+        },
+        "2026-11-24": {
+          "price": 10423.6031,
+          "price_at_cairo": "2026-11-24T09:00:00+02:00",
+          "available_at_cairo": "2026-11-24T09:20:00+02:00",
+          "source": "TradingView SZSE:399001"
+        },
+        "2026-11-25": {
+          "price": 10086.3553,
+          "price_at_cairo": "2026-11-25T09:00:00+02:00",
+          "available_at_cairo": "2026-11-25T09:20:00+02:00",
+          "source": "TradingView SZSE:399001"
+        },
+        "2026-11-26": {
+          "price": 10084.0444,
+          "price_at_cairo": "2026-11-26T09:00:00+02:00",
+          "available_at_cairo": "2026-11-26T09:20:00+02:00",
+          "source": "TradingView SZSE:399001"
+        },
+        "2026-11-27": {
+          "price": 10814.0186,
+          "price_at_cairo": "2026-11-27T09:00:00+02:00",
+          "available_at_cairo": "2026-11-27T09:20:00+02:00",
+          "source": "TradingView SZSE:399001"
         }
       }
     },
     "HONG_KONG": {
-      "checked_at_cairo": "2026-11-23T16:38:16.488902+02:00",
+      "checked_at_cairo": "2026-11-29T23:25:35.125385+02:00",
       "rows": {
         "2023-06-28": {
           "price": 19146.93,
@@ -20836,36 +20860,36 @@
           "price_at_cairo": "2026-11-23T09:00:00+02:00",
           "available_at_cairo": "2026-11-23T09:20:00+02:00",
           "source": "TradingView HSI:HSI"
+        },
+        "2026-11-24": {
+          "price": 22240.08,
+          "price_at_cairo": "2026-11-24T09:00:00+02:00",
+          "available_at_cairo": "2026-11-24T09:20:00+02:00",
+          "source": "TradingView HSI:HSI"
+        },
+        "2026-11-25": {
+          "price": 22017.39,
+          "price_at_cairo": "2026-11-25T09:00:00+02:00",
+          "available_at_cairo": "2026-11-25T09:20:00+02:00",
+          "source": "TradingView HSI:HSI"
+        },
+        "2026-11-26": {
+          "price": 22335.45,
+          "price_at_cairo": "2026-11-26T09:00:00+02:00",
+          "available_at_cairo": "2026-11-26T09:20:00+02:00",
+          "source": "TradingView HSI:HSI"
+        },
+        "2026-11-27": {
+          "price": 22667.79,
+          "price_at_cairo": "2026-11-27T09:00:00+02:00",
+          "available_at_cairo": "2026-11-27T09:20:00+02:00",
+          "source": "TradingView HSI:HSI"
         }
       }
     },
     "TAIWAN": {
-      "checked_at_cairo": "2026-11-23T16:38:16.488902+02:00",
+      "checked_at_cairo": "2026-11-29T23:25:35.125385+02:00",
       "rows": {
-        "2022-12-15": {
-          "price": 14742.32,
-          "price_at_cairo": "2022-12-15T08:00:00+02:00",
-          "available_at_cairo": "2022-12-15T08:20:00+02:00",
-          "source": "TradingView TWSE:IX0001"
-        },
-        "2022-12-16": {
-          "price": 14503.6,
-          "price_at_cairo": "2022-12-16T08:00:00+02:00",
-          "available_at_cairo": "2022-12-16T08:20:00+02:00",
-          "source": "TradingView TWSE:IX0001"
-        },
-        "2022-12-19": {
-          "price": 14429.13,
-          "price_at_cairo": "2022-12-19T08:00:00+02:00",
-          "available_at_cairo": "2022-12-19T08:20:00+02:00",
-          "source": "TradingView TWSE:IX0001"
-        },
-        "2022-12-20": {
-          "price": 14166.39,
-          "price_at_cairo": "2022-12-20T08:00:00+02:00",
-          "available_at_cairo": "2022-12-20T08:20:00+02:00",
-          "source": "TradingView TWSE:IX0001"
-        },
         "2022-12-21": {
           "price": 14220.61,
           "price_at_cairo": "2022-12-21T08:00:00+02:00",
@@ -26541,11 +26565,35 @@
           "price_at_cairo": "2026-11-23T08:00:00+02:00",
           "available_at_cairo": "2026-11-23T08:20:00+02:00",
           "source": "TradingView TWSE:IX0001"
+        },
+        "2026-11-24": {
+          "price": 40118.88,
+          "price_at_cairo": "2026-11-24T08:00:00+02:00",
+          "available_at_cairo": "2026-11-24T08:20:00+02:00",
+          "source": "TradingView TWSE:IX0001"
+        },
+        "2026-11-25": {
+          "price": 38106.25,
+          "price_at_cairo": "2026-11-25T08:00:00+02:00",
+          "available_at_cairo": "2026-11-25T08:20:00+02:00",
+          "source": "TradingView TWSE:IX0001"
+        },
+        "2026-11-26": {
+          "price": 39254.51,
+          "price_at_cairo": "2026-11-26T08:00:00+02:00",
+          "available_at_cairo": "2026-11-26T08:20:00+02:00",
+          "source": "TradingView TWSE:IX0001"
+        },
+        "2026-11-27": {
+          "price": 39115.71,
+          "price_at_cairo": "2026-11-27T08:00:00+02:00",
+          "available_at_cairo": "2026-11-27T08:20:00+02:00",
+          "source": "TradingView TWSE:IX0001"
         }
       }
     },
     "BSE": {
-      "checked_at_cairo": "2026-11-23T16:38:16.488902+02:00",
+      "checked_at_cairo": "2026-11-29T23:25:35.125385+02:00",
       "rows": {
         "2023-12-15": {
           "price": 70954.25,
@@ -30872,11 +30920,29 @@
           "price_at_cairo": "2026-11-23T08:45:00+02:00",
           "available_at_cairo": "2026-11-23T09:05:00+02:00",
           "source": "TradingView BSE:SENSEX"
+        },
+        "2026-11-25": {
+          "price": 84307.52,
+          "price_at_cairo": "2026-11-25T08:45:00+02:00",
+          "available_at_cairo": "2026-11-25T09:05:00+02:00",
+          "source": "TradingView BSE:SENSEX"
+        },
+        "2026-11-26": {
+          "price": 84444.64,
+          "price_at_cairo": "2026-11-26T08:45:00+02:00",
+          "available_at_cairo": "2026-11-26T09:05:00+02:00",
+          "source": "TradingView BSE:SENSEX"
+        },
+        "2026-11-27": {
+          "price": 83745.59,
+          "price_at_cairo": "2026-11-27T08:45:00+02:00",
+          "available_at_cairo": "2026-11-27T09:05:00+02:00",
+          "source": "TradingView BSE:SENSEX"
         }
       }
     },
     "NSE": {
-      "checked_at_cairo": "2026-11-23T16:38:16.488902+02:00",
+      "checked_at_cairo": "2026-11-29T23:25:35.125385+02:00",
       "rows": {
         "2023-12-15": {
           "price": 21311.1,
@@ -35203,11 +35269,29 @@
           "price_at_cairo": "2026-11-23T08:45:00+02:00",
           "available_at_cairo": "2026-11-23T09:05:00+02:00",
           "source": "TradingView NSE:NIFTY"
+        },
+        "2026-11-25": {
+          "price": 25897.85,
+          "price_at_cairo": "2026-11-25T08:45:00+02:00",
+          "available_at_cairo": "2026-11-25T09:05:00+02:00",
+          "source": "TradingView NSE:NIFTY"
+        },
+        "2026-11-26": {
+          "price": 25943.9,
+          "price_at_cairo": "2026-11-26T08:45:00+02:00",
+          "available_at_cairo": "2026-11-26T09:05:00+02:00",
+          "source": "TradingView NSE:NIFTY"
+        },
+        "2026-11-27": {
+          "price": 25720.95,
+          "price_at_cairo": "2026-11-27T08:45:00+02:00",
+          "available_at_cairo": "2026-11-27T09:05:00+02:00",
+          "source": "TradingView NSE:NIFTY"
         }
       }
     },
     "KOREA": {
-      "checked_at_cairo": "2026-11-23T16:38:16.488902+02:00",
+      "checked_at_cairo": "2026-11-29T23:25:35.125385+02:00",
       "rows": {
         "2023-12-13": {
           "price": 2510.66,
@@ -39498,6 +39582,30 @@
           "price_at_cairo": "2026-11-23T09:00:00+02:00",
           "available_at_cairo": "2026-11-23T09:20:00+02:00",
           "source": "TradingView KRX:KOSPI"
+        },
+        "2026-11-24": {
+          "price": 5006.03,
+          "price_at_cairo": "2026-11-24T09:00:00+02:00",
+          "available_at_cairo": "2026-11-24T09:20:00+02:00",
+          "source": "TradingView KRX:KOSPI"
+        },
+        "2026-11-25": {
+          "price": 4697.51,
+          "price_at_cairo": "2026-11-25T09:00:00+02:00",
+          "available_at_cairo": "2026-11-25T09:20:00+02:00",
+          "source": "TradingView KRX:KOSPI"
+        },
+        "2026-11-26": {
+          "price": 4711.21,
+          "price_at_cairo": "2026-11-26T09:00:00+02:00",
+          "available_at_cairo": "2026-11-26T09:20:00+02:00",
+          "source": "TradingView KRX:KOSPI"
+        },
+        "2026-11-27": {
+          "price": 4915.68,
+          "price_at_cairo": "2026-11-27T09:00:00+02:00",
+          "available_at_cairo": "2026-11-27T09:20:00+02:00",
+          "source": "TradingView KRX:KOSPI"
         }
       }
     },
@@ -39716,7 +39824,7 @@
       }
     },
     "SAUDI": {
-      "checked_at_cairo": "2026-11-23T16:38:16.488902+02:00",
+      "checked_at_cairo": "2026-11-29T23:25:35.125385+02:00",
       "rows": {
         "2024-11-24": {
           "price": 11911.79,
@@ -41162,6 +41270,30 @@
           "price": 10032.12,
           "price_at_cairo": "2026-11-23T09:30:00+02:00",
           "available_at_cairo": "2026-11-23T09:50:00+02:00",
+          "source": "TradingView TADAWUL:TASI"
+        },
+        "2026-11-24": {
+          "price": 10020.47,
+          "price_at_cairo": "2026-11-24T09:30:00+02:00",
+          "available_at_cairo": "2026-11-24T09:50:00+02:00",
+          "source": "TradingView TADAWUL:TASI"
+        },
+        "2026-11-25": {
+          "price": 9955.15,
+          "price_at_cairo": "2026-11-25T09:30:00+02:00",
+          "available_at_cairo": "2026-11-25T09:50:00+02:00",
+          "source": "TradingView TADAWUL:TASI"
+        },
+        "2026-11-26": {
+          "price": 9928.72,
+          "price_at_cairo": "2026-11-26T09:30:00+02:00",
+          "available_at_cairo": "2026-11-26T09:50:00+02:00",
+          "source": "TradingView TADAWUL:TASI"
+        },
+        "2026-11-29": {
+          "price": 9956.62,
+          "price_at_cairo": "2026-11-29T09:30:00+02:00",
+          "available_at_cairo": "2026-11-29T09:50:00+02:00",
           "source": "TradingView TADAWUL:TASI"
         }
       }
