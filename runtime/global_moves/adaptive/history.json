@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_cairo": "2026-12-03T12:30:48.186189+02:00",
+  "generated_at_cairo": "2026-12-03T18:00:32.211573+02:00",
   "historical_prices_require_source_verification": true,
   "reference_index": "EGX30",
   "source_policy": "Egyptian Exchange history (Yahoo fallback); Yahoo daily charts for foreign indices; Saudi TradingView, Yahoo, or optional TASI API; verified local CSV overrides",
@@ -8,10 +8,6 @@
   "egx30": {
     "ticker": "^CASE30",
     "data": [
-      {
-        "date": "2024-06-12",
-        "close": 26133.39
-      },
       {
         "date": "2024-06-13",
         "close": 26417.6
@@ -2407,6 +2403,10 @@
       {
         "date": "2026-12-02",
         "close": 51108.51
+      },
+      {
+        "date": "2026-12-03",
+        "close": 50909.88
       }
     ]
   },
@@ -36145,10 +36145,6 @@
       "close_local": "15:00",
       "data": [
         {
-          "date": "2024-07-15",
-          "close": 11947.7
-        },
-        {
           "date": "2024-07-16",
           "close": 12080.37
         },
@@ -38543,6 +38539,10 @@
         {
           "date": "2026-12-02",
           "close": 10208.54
+        },
+        {
+          "date": "2026-12-03",
+          "close": 10223.76
         }
       ]
     },
