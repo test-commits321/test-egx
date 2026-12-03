@@ -4,8 +4,8 @@
   "ticker": "^GDAXI",
   "exchange": "Deutsche Boerse",
   "source_last_update": "yahoo",
-  "saved_at_cairo": "2026-12-02T05:42:04.023934+02:00",
-  "rows": 913,
+  "saved_at_cairo": "2026-12-03T12:30:45.616453+02:00",
+  "rows": 914,
   "data": [
     {
       "date": "2023-05-03",
@@ -3658,6 +3658,10 @@
     {
       "date": "2026-12-01",
       "close": 25558.80078125
+    },
+    {
+      "date": "2026-12-02",
+      "close": 25801.240234375
     }
   ]
 }
