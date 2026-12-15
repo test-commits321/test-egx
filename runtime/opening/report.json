@@ -1,13 +1,13 @@
 {
   "report_version": 2,
-  "updated_at_cairo": "2026-12-14T00:21:49.591621+02:00",
+  "updated_at_cairo": "2026-12-15T04:53:10.586942+02:00",
   "lookback_calendar_days": 600,
-  "window_start": "2025-04-24",
-  "window_end": "2026-12-14",
+  "window_start": "2025-04-25",
+  "window_end": "2026-12-15",
   "first_egx_open_session": "2025-04-27",
-  "last_egx_open_session": "2026-12-13",
-  "egx_open_sessions": 398,
-  "last_egx_open_gap": -2.1685473886701168e-05,
+  "last_egx_open_session": "2026-12-14",
+  "egx_open_sessions": 399,
+  "last_egx_open_gap": -0.00010375824329311722,
   "market_counts": [
     {
       "key": "JAPAN",

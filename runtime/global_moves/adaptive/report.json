@@ -16,7 +16,7 @@
     "accuracy": null,
     "status": "IN_PROGRESS"
   },
-  "frozen_model_trained_at": "2026-12-14T00:21:53.407163+02:00",
+  "frozen_model_trained_at": "2026-12-15T04:53:14.647584+02:00",
   "historical_walk_forward": {
     "test_days": 217,
     "accuracy": 0.5806451612903226,
@@ -87,7 +87,7 @@
     "last_test_session": "2026-11-23"
   },
   "model_version": 2,
-  "trained_through": "2026-12-13",
+  "trained_through": "2026-12-14",
   "active_markets": [
     "NASDAQ",
     "NYSE",
@@ -109,84 +109,84 @@
     "IBEX"
   ],
   "excluded_markets": [],
-  "complete_market_training_days": 567,
+  "complete_market_training_days": 566,
   "eligible_egx_days": 599,
   "market_observations": {
-    "NASDAQ": 583,
-    "NYSE": 583,
+    "NASDAQ": 584,
+    "NYSE": 584,
     "SHANGHAI": 596,
     "JAPAN": 599,
-    "EURONEXT": 573,
+    "EURONEXT": 572,
     "SHENZHEN": 596,
     "HONG_KONG": 593,
-    "CANADA": 583,
+    "CANADA": 584,
     "TAIWAN": 595,
     "BSE": 593,
-    "NSE": 592,
+    "NSE": 593,
     "KOREA": 599,
     "GERMANY": 576,
-    "SWITZERLAND": 583,
+    "SWITZERLAND": 584,
     "SAUDI": 583,
-    "DOW": 583,
-    "FTSE": 578,
-    "IBEX": 573
+    "DOW": 584,
+    "FTSE": 577,
+    "IBEX": 572
   },
   "country_weights": [
     {
       "country": "China",
-      "model_weight": 0.17225662406139275
+      "model_weight": 0.17022043006346516
     },
     {
       "country": "USA",
-      "model_weight": 0.16423257785724565
+      "model_weight": 0.16088075754165507
     },
     {
       "country": "United Kingdom",
-      "model_weight": 0.08101367538559863
+      "model_weight": 0.08134492734573535
     },
     {
       "country": "Switzerland",
-      "model_weight": 0.07665706978732073
+      "model_weight": 0.07624156916308165
     },
     {
       "country": "Germany",
-      "model_weight": 0.07166144867952529
-    },
-    {
-      "country": "Canada",
-      "model_weight": 0.06602046967523025
+      "model_weight": 0.07320173304457621
     },
     {
       "country": "Taiwan",
-      "model_weight": 0.06502393924334944
-    },
-    {
-      "country": "South Korea",
-      "model_weight": 0.06494234291726193
+      "model_weight": 0.06617973377380153
     },
     {
       "country": "Europe",
-      "model_weight": 0.06326201423570707
+      "model_weight": 0.06593325158149684
+    },
+    {
+      "country": "South Korea",
+      "model_weight": 0.06497430783744274
+    },
+    {
+      "country": "Canada",
+      "model_weight": 0.064696098134688
     },
     {
       "country": "India",
-      "model_weight": 0.04802799703094833
+      "model_weight": 0.04813613149996392
     },
     {
       "country": "Saudi Arabia",
-      "model_weight": 0.04615799786853833
+      "model_weight": 0.04696264911451443
     },
     {
       "country": "Hong Kong",
-      "model_weight": 0.046001897232773765
+      "model_weight": 0.043903987735451684
     },
     {
       "country": "Japan",
-      "model_weight": 0.018713645287530677
+      "model_weight": 0.022077917538283927
     },
     {
       "country": "Spain",
-      "model_weight": 0.016028300737577102
+      "model_weight": 0.015246505625843523
     }
   ],
   "market_weights": [
@@ -195,162 +195,162 @@
       "key": "SHANGHAI",
       "country": "China",
       "ticker": "000001.SS",
-      "model_weight": 0.0902136113529575,
-      "signed_standardized_coefficient": -0.3056224628270338,
-      "signed_momentum_standardized_coefficient": 0.21418711866958265
+      "model_weight": 0.08768957146046127,
+      "signed_standardized_coefficient": -0.2934133023956508,
+      "signed_momentum_standardized_coefficient": 0.21615945749992047
     },
     {
       "exchange": "Dow Jones Industrial Average",
       "key": "DOW",
       "country": "USA",
       "ticker": "^DJI",
-      "model_weight": 0.08340736663030522,
-      "signed_standardized_coefficient": 0.1357210170712742,
-      "signed_momentum_standardized_coefficient": 0.34487107642341175
+      "model_weight": 0.08503663128690889,
+      "signed_standardized_coefficient": 0.14003767952378487,
+      "signed_momentum_standardized_coefficient": 0.3541185830214205
     },
     {
       "exchange": "Shenzhen",
       "key": "SHENZHEN",
       "country": "China",
       "ticker": "399001.SZ",
-      "model_weight": 0.08204301270843527,
-      "signed_standardized_coefficient": 0.3126263061002233,
-      "signed_momentum_standardized_coefficient": -0.1601043989575697
+      "model_weight": 0.08253085860300388,
+      "signed_standardized_coefficient": 0.31014296957689025,
+      "signed_momentum_standardized_coefficient": -0.16945200043441166
     },
     {
       "exchange": "FTSE 100",
       "key": "FTSE",
       "country": "United Kingdom",
       "ticker": "^FTSE",
-      "model_weight": 0.08101367538559863,
-      "signed_standardized_coefficient": 0.16372277402988641,
-      "signed_momentum_standardized_coefficient": 0.30307690360335143
+      "model_weight": 0.08134492734573535,
+      "signed_standardized_coefficient": 0.17554111388240384,
+      "signed_momentum_standardized_coefficient": 0.29716229247146553
     },
     {
       "exchange": "SIX",
       "key": "SWITZERLAND",
       "country": "Switzerland",
       "ticker": "^SSMI",
-      "model_weight": 0.07665706978732073,
-      "signed_standardized_coefficient": -0.12081852900272619,
-      "signed_momentum_standardized_coefficient": -0.32087844739924776
+      "model_weight": 0.07624156916308165,
+      "signed_standardized_coefficient": -0.13424516504177675,
+      "signed_momentum_standardized_coefficient": -0.3088021229098827
     },
     {
       "exchange": "Deutsche Boerse",
       "key": "GERMANY",
       "country": "Germany",
       "ticker": "^GDAXI",
-      "model_weight": 0.07166144867952529,
-      "signed_standardized_coefficient": 0.11913593794068494,
-      "signed_momentum_standardized_coefficient": 0.293776338697979
-    },
-    {
-      "exchange": "TMX",
-      "key": "CANADA",
-      "country": "Canada",
-      "ticker": "^GSPTSE",
-      "model_weight": 0.06602046967523025,
-      "signed_standardized_coefficient": 0.05190738421707627,
-      "signed_momentum_standardized_coefficient": -0.32850164938011867
+      "model_weight": 0.07320173304457621,
+      "signed_standardized_coefficient": 0.1382160359825936,
+      "signed_momentum_standardized_coefficient": 0.2871664640731014
     },
     {
       "exchange": "TWSE",
       "key": "TAIWAN",
       "country": "Taiwan",
       "ticker": "^TWII",
-      "model_weight": 0.06502393924334944,
-      "signed_standardized_coefficient": 0.159150167857175,
-      "signed_momentum_standardized_coefficient": 0.2155168711676275
-    },
-    {
-      "exchange": "KRX",
-      "key": "KOREA",
-      "country": "South Korea",
-      "ticker": "^KS11",
-      "model_weight": 0.06494234291726193,
-      "signed_standardized_coefficient": 0.24108565326958412,
-      "signed_momentum_standardized_coefficient": -0.13311122885229526
+      "model_weight": 0.06617973377380153,
+      "signed_standardized_coefficient": 0.15923032373011367,
+      "signed_momentum_standardized_coefficient": 0.22534664507712787
     },
     {
       "exchange": "Euronext (CAC 40 proxy)",
       "key": "EURONEXT",
       "country": "Europe",
       "ticker": "^FCHI",
-      "model_weight": 0.06326201423570707,
-      "signed_standardized_coefficient": -0.33043835752946876,
-      "signed_momentum_standardized_coefficient": -0.03407649395827001
+      "model_weight": 0.06593325158149684,
+      "signed_standardized_coefficient": -0.3436025332036016,
+      "signed_momentum_standardized_coefficient": -0.03954210324181005
     },
     {
-      "exchange": "S&P 500",
-      "key": "NYSE",
-      "country": "USA",
-      "ticker": "^GSPC",
-      "model_weight": 0.047879080405276275,
-      "signed_standardized_coefficient": 0.13344501178189866,
-      "signed_momentum_standardized_coefficient": -0.14243358762962574
+      "exchange": "KRX",
+      "key": "KOREA",
+      "country": "South Korea",
+      "ticker": "^KS11",
+      "model_weight": 0.06497430783744274,
+      "signed_standardized_coefficient": 0.24423973106534458,
+      "signed_momentum_standardized_coefficient": -0.13333238857899493
+    },
+    {
+      "exchange": "TMX",
+      "key": "CANADA",
+      "country": "Canada",
+      "ticker": "^GSPTSE",
+      "model_weight": 0.064696098134688,
+      "signed_standardized_coefficient": 0.0537344798176926,
+      "signed_momentum_standardized_coefficient": -0.32222093576821303
     },
     {
       "exchange": "Tadawul",
       "key": "SAUDI",
       "country": "Saudi Arabia",
       "ticker": "^TASI.SR",
-      "model_weight": 0.04615799786853833,
-      "signed_standardized_coefficient": 0.23264010827438156,
-      "signed_momentum_standardized_coefficient": -0.0333216373528213
+      "model_weight": 0.04696264911451443,
+      "signed_standardized_coefficient": 0.2385856290278336,
+      "signed_momentum_standardized_coefficient": -0.034318962963253076
     },
     {
       "exchange": "HKEX",
       "key": "HONG_KONG",
       "country": "Hong Kong",
       "ticker": "^HSI",
-      "model_weight": 0.046001897232773765,
-      "signed_standardized_coefficient": 0.09138419138317763,
-      "signed_momentum_standardized_coefficient": 0.17367810453869567
+      "model_weight": 0.043903987735451684,
+      "signed_standardized_coefficient": 0.08336392597895065,
+      "signed_momentum_standardized_coefficient": 0.17176648266790834
+    },
+    {
+      "exchange": "S&P 500",
+      "key": "NYSE",
+      "country": "USA",
+      "ticker": "^GSPC",
+      "model_weight": 0.043471677824015696,
+      "signed_standardized_coefficient": 0.13609651354798058,
+      "signed_momentum_standardized_coefficient": -0.11652169950900743
     },
     {
       "exchange": "BSE",
       "key": "BSE",
       "country": "India",
       "ticker": "^BSESN",
-      "model_weight": 0.03984066156067793,
-      "signed_standardized_coefficient": 0.1125520440188123,
-      "signed_momentum_standardized_coefficient": 0.11700929713378752
+      "model_weight": 0.040318325158582864,
+      "signed_standardized_coefficient": 0.12616150534875367,
+      "signed_momentum_standardized_coefficient": 0.10813226394728849
     },
     {
       "exchange": "Nasdaq US",
       "key": "NASDAQ",
       "country": "USA",
       "ticker": "^IXIC",
-      "model_weight": 0.032946130821664164,
-      "signed_standardized_coefficient": 0.10011072441427801,
-      "signed_momentum_standardized_coefficient": -0.08972442593058833
+      "model_weight": 0.032372448430730484,
+      "signed_standardized_coefficient": 0.08111558924695153,
+      "signed_momentum_standardized_coefficient": -0.10700390565629808
     },
     {
       "exchange": "Japan Exchange Group",
       "key": "JAPAN",
       "country": "Japan",
       "ticker": "^N225",
-      "model_weight": 0.018713645287530677,
-      "signed_standardized_coefficient": -0.0413725011045545,
-      "signed_momentum_standardized_coefficient": -0.06645526434348674
+      "model_weight": 0.022077917538283927,
+      "signed_standardized_coefficient": -0.05985604707359853,
+      "signed_momentum_standardized_coefficient": -0.06844091213554615
     },
     {
       "exchange": "IBEX 35",
       "key": "IBEX",
       "country": "Spain",
       "ticker": "^IBEX",
-      "model_weight": 0.016028300737577102,
-      "signed_standardized_coefficient": 0.001515639910302338,
-      "signed_momentum_standardized_coefficient": -0.09083920736329285
+      "model_weight": 0.015246505625843523,
+      "signed_standardized_coefficient": 0.003239141085329969,
+      "signed_momentum_standardized_coefficient": -0.08535980883686835
     },
     {
       "exchange": "NSE",
       "key": "NSE",
       "country": "India",
       "ticker": "^NSEI",
-      "model_weight": 0.008187335470270401,
-      "signed_standardized_coefficient": 0.001594672564663998,
-      "signed_momentum_standardized_coefficient": 0.045580641232749346
+      "model_weight": 0.007817806341381059,
+      "signed_standardized_coefficient": -0.0025420637889762275,
+      "signed_momentum_standardized_coefficient": 0.04288798093992168
     }
   ],
   "method": "Model refits after each newly confirmed EGX close. The target compares the final EGX30 close to the previous session close."

@@ -4,8 +4,8 @@
   "ticker": "^FCHI",
   "exchange": "Euronext (CAC 40 proxy)",
   "source_last_update": "yahoo",
-  "saved_at_cairo": "2026-12-14T00:21:50.254671+02:00",
-  "rows": 925,
+  "saved_at_cairo": "2026-12-15T04:53:11.213098+02:00",
+  "rows": 926,
   "data": [
     {
       "date": "2023-05-03",
@@ -3706,6 +3706,10 @@
     {
       "date": "2026-12-11",
       "close": 8230.2900390625
+    },
+    {
+      "date": "2026-12-14",
+      "close": 8216.080078125
     }
   ]
 }

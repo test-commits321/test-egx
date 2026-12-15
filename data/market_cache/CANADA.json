@@ -4,8 +4,8 @@
   "ticker": "^GSPTSE",
   "exchange": "TMX",
   "source_last_update": "yahoo",
-  "saved_at_cairo": "2026-12-14T00:21:50.254671+02:00",
-  "rows": 908,
+  "saved_at_cairo": "2026-12-15T04:53:11.213098+02:00",
+  "rows": 909,
   "data": [
     {
       "date": "2023-05-03",
@@ -3638,6 +3638,10 @@
     {
       "date": "2026-12-11",
       "close": 34712.0
+    },
+    {
+      "date": "2026-12-14",
+      "close": 34393.96875
     }
   ]
 }
