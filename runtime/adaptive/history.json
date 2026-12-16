@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_cairo": "2026-12-15T04:53:11.213098+02:00",
+  "generated_at_cairo": "2026-12-16T04:41:34.289810+02:00",
   "historical_prices_require_source_verification": true,
   "reference_index": "EGX30",
   "source_policy": "Egyptian Exchange history (Yahoo fallback); Yahoo daily charts for foreign indices; Saudi TradingView, Yahoo, or optional TASI API; verified local CSV overrides",
@@ -8,10 +8,6 @@
   "egx30": {
     "ticker": "^CASE30",
     "data": [
-      {
-        "date": "2024-07-02",
-        "close": 27985.89
-      },
       {
         "date": "2024-07-03",
         "close": 28161.17
@@ -2407,6 +2403,10 @@
       {
         "date": "2026-12-14",
         "close": 49667.14
+      },
+      {
+        "date": "2026-12-15",
+        "close": 49651.46
       }
     ]
   },
@@ -2418,10 +2418,6 @@
       "timezone": "America/New_York",
       "close_local": "16:00",
       "data": [
-        {
-          "date": "2024-07-25",
-          "close": 17181.720703125
-        },
         {
           "date": "2024-07-26",
           "close": 17357.880859375
@@ -4817,6 +4813,10 @@
         {
           "date": "2026-12-14",
           "close": 23308.75
+        },
+        {
+          "date": "2026-12-15",
+          "close": 23106.427734375
         }
       ]
     },
@@ -4827,10 +4827,6 @@
       "timezone": "America/New_York",
       "close_local": "16:00",
       "data": [
-        {
-          "date": "2024-07-25",
-          "close": 5399.22021484375
-        },
         {
           "date": "2024-07-26",
           "close": 5459.10009765625
@@ -7226,6 +7222,10 @@
         {
           "date": "2026-12-14",
           "close": 6984.580078125
+        },
+        {
+          "date": "2026-12-15",
+          "close": 6893.4599609375
         }
       ]
     },
@@ -19282,10 +19282,6 @@
       "close_local": "16:00",
       "data": [
         {
-          "date": "2024-07-25",
-          "close": 22608.0
-        },
-        {
           "date": "2024-07-26",
           "close": 22814.80078125
         },
@@ -21679,7 +21675,11 @@
         },
         {
           "date": "2026-12-14",
-          "close": 34393.96875
+          "close": 34394.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 34220.8984375
         }
       ]
     },
@@ -36145,10 +36145,6 @@
       "close_local": "15:00",
       "data": [
         {
-          "date": "2024-07-25",
-          "close": 12026.21
-        },
-        {
           "date": "2024-07-28",
           "close": 12175.43
         },
@@ -38543,6 +38539,10 @@
         {
           "date": "2026-12-14",
           "close": 9992.91
+        },
+        {
+          "date": "2026-12-15",
+          "close": 9906.55
         }
       ]
     },
@@ -38553,10 +38553,6 @@
       "timezone": "America/New_York",
       "close_local": "16:00",
       "data": [
-        {
-          "date": "2024-07-25",
-          "close": 39935.0703125
-        },
         {
           "date": "2024-07-26",
           "close": 40589.33984375
@@ -40952,6 +40948,10 @@
         {
           "date": "2026-12-14",
           "close": 48499.55078125
+        },
+        {
+          "date": "2026-12-15",
+          "close": 47713.51171875
         }
       ]
     },
