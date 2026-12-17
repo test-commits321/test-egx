@@ -6,10 +6,6 @@
   "predictions": [],
   "recent_egx": [
     {
-      "date": "2026-12-09",
-      "close": 50947.51
-    },
-    {
       "date": "2026-12-10",
       "close": 50725.17
     },
@@ -28,6 +24,10 @@
     {
       "date": "2026-12-16",
       "close": 49005.85
+    },
+    {
+      "date": "2026-12-17",
+      "close": 50029.36
     }
   ],
   "completed_at_cairo": null

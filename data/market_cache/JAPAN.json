@@ -4,8 +4,8 @@
   "ticker": "^N225",
   "exchange": "Japan Exchange Group",
   "source_last_update": "yahoo",
-  "saved_at_cairo": "2026-12-16T23:52:59.540993+02:00",
-  "rows": 883,
+  "saved_at_cairo": "2026-12-17T20:34:59.872106+02:00",
+  "rows": 884,
   "data": [
     {
       "date": "2023-05-08",
@@ -3538,6 +3538,10 @@
     {
       "date": "2026-12-15",
       "close": 58198.2109375
+    },
+    {
+      "date": "2026-12-16",
+      "close": 58033.109375
     }
   ]
 }
