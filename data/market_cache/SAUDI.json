@@ -4,8 +4,8 @@
   "ticker": "^TASI.SR",
   "exchange": "Tadawul",
   "source_last_update": "tradingview",
-  "saved_at_cairo": "2026-12-17T20:34:59.872106+02:00",
-  "rows": 743,
+  "saved_at_cairo": "2026-12-20T19:53:11.306125+02:00",
+  "rows": 744,
   "data": [
     {
       "date": "2023-12-27",
@@ -2978,6 +2978,10 @@
     {
       "date": "2026-12-17",
       "close": 9831.03
+    },
+    {
+      "date": "2026-12-20",
+      "close": 9957.83
     }
   ]
 }

@@ -40244,7 +40244,7 @@
       }
     },
     "SAUDI": {
-      "checked_at_cairo": "2026-12-17T20:35:03.315400+02:00",
+      "checked_at_cairo": "2026-12-20T19:53:14.368310+02:00",
       "rows": {
         "2024-11-24": {
           "price": 11911.79,
@@ -41798,6 +41798,12 @@
           "price": 9810.16,
           "price_at_cairo": "2026-12-17T09:30:00+02:00",
           "available_at_cairo": "2026-12-17T09:50:00+02:00",
+          "source": "TradingView TADAWUL:TASI"
+        },
+        "2026-12-20": {
+          "price": 9922.6,
+          "price_at_cairo": "2026-12-20T09:30:00+02:00",
+          "available_at_cairo": "2026-12-20T09:50:00+02:00",
           "source": "TradingView TADAWUL:TASI"
         }
       }

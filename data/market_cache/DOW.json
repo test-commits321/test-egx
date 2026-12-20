@@ -4,8 +4,8 @@
   "ticker": "^DJI",
   "exchange": "Dow Jones Industrial Average",
   "source_last_update": "yahoo",
-  "saved_at_cairo": "2026-12-17T20:34:59.872106+02:00",
-  "rows": 910,
+  "saved_at_cairo": "2026-12-20T19:53:11.306125+02:00",
+  "rows": 912,
   "data": [
     {
       "date": "2023-05-03",
@@ -3646,6 +3646,14 @@
     {
       "date": "2026-12-16",
       "close": 47916.421875
+    },
+    {
+      "date": "2026-12-17",
+      "close": 48973.7890625
+    },
+    {
+      "date": "2026-12-18",
+      "close": 49574.62890625
     }
   ]
 }
